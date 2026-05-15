@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aadyank.github.io/yuva-ta-website/sitemap.xml
+

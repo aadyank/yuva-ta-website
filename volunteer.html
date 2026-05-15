@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Volunteer, mentor, or contact YUVA-TA for programs serving Telugu American youth in North New Jersey." />
+  <title>Volunteer &amp; connect | YUVA-TA</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://aadyank.github.io/yuva-ta-website/volunteer.html" />
+  <meta property="og:title" content="Volunteer &amp; connect | YUVA-TA" />
+  <meta property="og:description" content="Sign up to volunteer, mentor, or reach our team." />
+  <meta property="og:url" content="https://aadyank.github.io/yuva-ta-website/volunteer.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="auth-config.js"></script>
+  <script src="auth-core.js"></script>
+  <script src="auth-guard.js"></script>
+</head>
+<body class="page-sub">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="index.html" aria-label="YUVA-TA home">
+        <span class="logo-mark">Y</span>
+        <span class="logo-text">YUVA-TA</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="navToggle">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#impact">Impact</a></li>
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="parents.html">Parents</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="volunteer.html" class="nav-cta" aria-current="page">Connect</a></li>
+          <li><a href="donate.html" class="nav-pill">Donate</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Volunteer · mentor · partner</p>
+        <h1>Connect with YUVA-TA</h1>
+        <p class="page-lead">Tell us how you’d like to help or ask a question. We reply within a few business days.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap volunteer-grid">
+        <div class="card form-card">
+          <h2>Send a message</h2>
+          <p class="muted small">Uses FormSubmit—first submission activates the inbox for <strong>hello@yuva-ta.org</strong> unless you change <code>formSubmitEmail</code> in <code>site-config.js</code>.</p>
+          <form id="contact-form" class="contact-form" method="POST" action="#">
+            <input type="hidden" name="_subject" value="YUVA-TA website — new message" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" id="form-next" name="_next" value="" />
+
+            <label class="form-field">
+              <span class="form-label">Full name</span>
+              <input name="name" type="text" autocomplete="name" required maxlength="120" />
+            </label>
+            <label class="form-field">
+              <span class="form-label">Email</span>
+              <input name="email" type="email" autocomplete="email" required maxlength="120" />
+            </label>
+            <label class="form-field">
+              <span class="form-label">Phone (optional)</span>
+              <input name="phone" type="tel" autocomplete="tel" maxlength="40" />
+            </label>
+
+            <fieldset class="form-fieldset">
+              <legend class="form-label">I’m interested in</legend>
+              <label class="form-check"><input type="checkbox" name="Volunteer at events" value="Yes" /> Volunteering at events</label>
+              <label class="form-check"><input type="checkbox" name="Mentor students" value="Yes" /> Mentoring students</label>
+              <label class="form-check"><input type="checkbox" name="Tutoring academics" value="Yes" /> Tutoring / academics</label>
+              <label class="form-check"><input type="checkbox" name="Sponsor or in-kind" value="Yes" /> Sponsorship or in-kind gifts</label>
+              <label class="form-check"><input type="checkbox" name="Host workshop" value="Yes" /> Hosting a talk or workshop</label>
+            </fieldset>
+
+            <label class="form-field">
+              <span class="form-label">Message</span>
+              <textarea name="message" rows="5" required maxlength="4000" placeholder="Share your skills, availability, or questions."></textarea>
+            </label>
+
+            <input type="text" name="botcheck" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </form>
+        </div>
+
+        <aside class="volunteer-aside">
+          <div class="card">
+            <h2>Quick links</h2>
+            <ul class="aside-links">
+              <li><a href="events.html">Events calendar</a></li>
+              <li><a href="parents.html">Resources for parents</a></li>
+              <li><a href="faq.html">FAQ</a></li>
+              <li><a href="donate.html">Donate</a></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2>Group chat</h2>
+            <p class="small">Many families coordinate on WhatsApp or Instagram. Add your real invite link in <code>site-config.js</code> when ready.</p>
+            <a class="btn btn-secondary btn-block" href="mailto:hello@yuva-ta.org?subject=WhatsApp%20%2F%20social%20links">Request an invite</a>
+          </div>
+          <div class="card card-soft">
+            <h2>Safety</h2>
+            <p class="small">Youth programs use age-appropriate supervision and volunteer screening. Ask us for the full safety policy.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer-wide">
+    <div class="wrap footer-wide">
+      <div class="footer-col footer-brand-block">
+        <div class="footer-brand">
+          <span class="logo-mark">Y</span>
+          <div>
+            <strong>YUVA-TA</strong>
+            <p class="small">Youth · Unity · Values · Awareness · Telugu Heritage · Action</p>
+          </div>
+        </div>
+        <p class="small footer-tagline">North New Jersey · Telugu American youth &amp; families</p>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="programs.html">Programs</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="parents.html">For parents</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Get involved</h3>
+        <ul class="footer-links">
+          <li><a href="volunteer.html">Volunteer / contact</a></li>
+          <li><a href="donate.html">Donate</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3 class="footer-heading">Follow</h3>
+        <ul class="footer-social" id="footer-social">
+          <li><a class="social-link" href="#" data-social="instagram" aria-label="Instagram">Instagram</a></li>
+          <li><a class="social-link" href="#" data-social="facebook" aria-label="Facebook">Facebook</a></li>
+          <li><a class="social-link" href="#" data-social="youtube" aria-label="YouTube">YouTube</a></li>
+        </ul>
+        <p class="small footer-copy-line">© <span id="year"></span> YUVA-TA.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="contact-form.js"></script>
+  <script src="social-newsletter.js"></script>
+  <script src="script.js"></script>
+  <script src="auth-ui.js"></script>
+</body>
+</html>
